@@ -1,0 +1,50 @@
+name: tube_shelf
+display_name: MyTubeShelf
+description: "Organize your YouTube subscriptions into groups"
+publish_to: "none"
+
+version: 1.0.3+8
+
+environment:
+  sdk: ">=3.8.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  provider: ^6.1.1
+  shared_preferences: ^2.2.2
+  google_sign_in: ^6.2.2
+  googleapis: ^14.0.0
+  googleapis_auth: ^2.0.0
+  extension_google_sign_in_as_googleapis_auth: ^2.0.12
+  http: ^1.1.2
+  html: ^0.15.4
+  intl: ^0.20.2
+  url_launcher: ^6.2.5
+  cached_network_image: ^3.3.1
+  uuid: ^4.2.2
+  json_annotation: ^4.8.1
+  path_provider: ^2.1.1
+  share_plus: ^10.0.0
+  sqflite: ^2.3.0
+  xml: ^6.5.0
+  file_picker: ^8.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  build_runner: ^2.4.7
+  json_serializable: ^6.7.1
+  flutter_native_splash: ^2.4.4
+
+flutter_native_splash:
+  color: "#000000"
+  image: assets/app_icon.png
+  ios: true
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/app_icon.png
