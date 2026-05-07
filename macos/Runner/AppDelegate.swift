@@ -15,7 +15,7 @@ class AppDelegate: FlutterAppDelegate {
 
         let binaryMessenger = flutterViewController.engine.binaryMessenger
         let icloudChannel = FlutterMethodChannel(
-            name: "technology.futureflow.nagreminder/icloud",
+            name: "com.yourcompany.mytubeshelf/icloud",
             binaryMessenger: binaryMessenger
         )
 

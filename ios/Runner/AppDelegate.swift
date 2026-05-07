@@ -10,7 +10,7 @@ import UIKit
     ) -> Bool {
         let controller: FlutterViewController = window?.rootViewController as! FlutterViewController
         let iCloudChannel = FlutterMethodChannel(
-            name: "technology.futureflow.nagreminder/icloud",
+            name: "com.yourcompany.mytubeshelf/icloud",
             binaryMessenger: controller.binaryMessenger)
 
         iCloudChannel.setMethodCallHandler({
